@@ -1,0 +1,8 @@
+{
+  "appId": "com.daymark.tasks",
+  "appName": "Daymark",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
